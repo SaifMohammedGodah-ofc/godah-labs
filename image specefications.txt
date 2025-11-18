@@ -1,0 +1,7 @@
+<section id="hero" class="mb-20 md:mb-32">
+            <div class="cyber-corners">
+                <img src="glabsbanner.png" alt="Godah Labs Cyber Banner" 
+                     class="w-full h-auto"
+                     onerror="this.style.display='none'; this.parentElement.innerHTML = '<div class=\'h-64 w-full bg-gray-900 flex items-center justify-center\'><h2 class=\'font-tech text-3xl text-red-500\'>// IMAGE LOAD FAILURE: GLABS_BANNER //</h2></div>';">
+            </div>
+        </section>

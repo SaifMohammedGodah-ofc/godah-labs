@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godah-Labs | Directives</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="directives.css">
+</head>
+<body class="overflow-x-hidden">
+    <div class="scanlines"></div>
+
+    <div class="fixed top-4 right-4 z-50 font-tech text-xs text-[var(--gl-blue)]">
+        STATUS: ONLINE // VER 1.0.2
+    </div>
+    <div class="fixed bottom-4 left-4 z-50 font-tech text-xs text-[var(--gl-yellow)]">
+        SYS_LINK: SECURE
+    </div>
+
+    <header id="site-header" class="site-header sticky top-0 z-50 bg-[var(--gl-black-alt)]/80 backdrop-blur-md border-b border-[var(--gl-blue-alt)]/30">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="Index.html" class="inline-flex items-center h-14 pr-4">
+                <img src="glabslogotransparent.png" alt="Godah Labs Logo" class="h-14 w-auto transform" style="transform: scale(1.18); transform-origin: left center;"
+                     onerror="this.style.display='none'; this.parentElement.innerHTML = '<span class=\'font-tech text-2xl text-white\'>GODAH LABS</span>';">
+            </a>
+            <div class="hidden md:flex space-x-6 lg:space-x-10 font-tech text-lg">
+                <a href="Index.html" class="text-gray-300 hover:text-[var(--gl-yellow)] transition-colors">ABOUT</a>
+                <a href="DIRECTIVES.html" class="text-gray-300 hover:text-[var(--gl-yellow)] transition-colors">DIRECTIVES</a>
+                <a href="Index.html" class="text-gray-300 hover:text-[var(--gl-yellow)] transition-colors">CONTACT</a>
+            </div>
+            <div class="md:hidden">
+                <button class="text-[var(--gl-yellow)] text-3xl">
+                    &#9776;
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 md:py-20">
+        <section id="overview" class="mb-20 md:mb-32 text-center max-w-4xl mx-auto">
+            <p class="font-tech text-sm tracking-[0.4em] text-[var(--gl-blue)] mb-4">// GODAH-LABS DIRECTIVE COMPENDIUM //</p>
+            <h1 class="glitch font-tech text-4xl md:text-6xl mb-6" data-text="MISSION DIRECTIVES">
+                MISSION DIRECTIVES
+            </h1>
+            <p class="terminal-line text-lg md:text-xl text-gray-300">
+                Every product shipped from Godah Labs follows a rigorous path: mission intelligence, rapid prototyping, automation-first deployment, and continuous hardening. This page captures the active directives powering client systems across the grid.
+            </p>
+        </section>
+
+        <section id="directives" class="mb-20 md:mb-32">
+            <h2 class="font-tech text-3xl md:text-4xl text-center text-[var(--gl-yellow-alt)] mb-12">// ACTIVE DIRECTIVES //</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="cyber-panel p-6 flex flex-col gap-4">
+                    <p class="font-tech text-sm text-[var(--gl-blue)]">01 // CASANDRA</p>
+                    <h3 class="font-tech text-2xl text-[var(--gl-yellow)]">Autonomous Ops Intelligence</h3>
+                    <p class="text-gray-400">Realtime AI copilots that interpret dashboards, trigger automations, and surface anomalies before humans notice.</p>
+                    <ul class="text-sm text-gray-400 space-y-2 list-disc list-inside">
+                        <li>Signal prioritization</li>
+                        <li>Secure command relays</li>
+                        <li>Adaptive learning loops</li>
+                    </ul>
+                </article>
+                <article class="cyber-panel p-6 flex flex-col gap-4">
+                    <p class="font-tech text-sm text-[var(--gl-blue)]">02 // OVERCLOCK</p>
+                    <h3 class="font-tech text-2xl text-[var(--gl-yellow)]">Automation Mesh</h3>
+                    <p class="text-gray-400">Distributed automation layer that binds CRMs, data lakes, internal tools, and low-code ops into one orchestrated grid.</p>
+                    <ul class="text-sm text-gray-400 space-y-2 list-disc list-inside">
+                        <li>Event streaming</li>
+                        <li>Custom logic blocks</li>
+                        <li>Self-healing workflows</li>
+                    </ul>
+                </article>
+                <article class="cyber-panel p-6 flex flex-col gap-4">
+                    <p class="font-tech text-sm text-[var(--gl-blue)]">03 // WATCHTOWER</p>
+                    <h3 class="font-tech text-2xl text-[var(--gl-yellow)]">Operational Intelligence Hub</h3>
+                    <p class="text-gray-400">Unified dashboards with biometric auth, drift detection, and red-team simulation sandboxes.</p>
+                    <ul class="text-sm text-gray-400 space-y-2 list-disc list-inside">
+                        <li>Perimeter scoring</li>
+                        <li>Threat injection labs</li>
+                        <li>Executive signal packs</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="pipeline" class="mb-20 md:mb-32">
+            <h2 class="font-tech text-3xl md:text-4xl text-center text-[var(--gl-magenta)] mb-12">// BUILD PIPELINE //</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="cyber-panel p-5">
+                    <p class="font-tech text-[var(--gl-blue)] text-sm mb-2">PHASE 01</p>
+                    <h3 class="font-tech text-xl text-white mb-2">Signal Capture</h3>
+                    <p class="text-gray-400 text-sm">Interviews, telemetry pulls, and system mapping to define the directive.</p>
+                </div>
+                <div class="cyber-panel p-5">
+                    <p class="font-tech text-[var(--gl-blue)] text-sm mb-2">PHASE 02</p>
+                    <h3 class="font-tech text-xl text-white mb-2">Prototype Sprints</h3>
+                    <p class="text-gray-400 text-sm">Zero-to-one builds with rapid interface exploration plus automation spine.</p>
+                </div>
+                <div class="cyber-panel p-5">
+                    <p class="font-tech text-[var(--gl-blue)] text-sm mb-2">PHASE 03</p>
+                    <h3 class="font-tech text-xl text-white mb-2">Hardening</h3>
+                    <p class="text-gray-400 text-sm">Security, observability, and scale tests layered before production flip.</p>
+                </div>
+                <div class="cyber-panel p-5">
+                    <p class="font-tech text-[var(--gl-blue)] text-sm mb-2">PHASE 04</p>
+                    <h3 class="font-tech text-xl text-white mb-2">Ops Loop</h3>
+                    <p class="text-gray-400 text-sm">Continuous upgrades, model tuning, and feature drops tied to new intel.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="text-center">
+            <h2 class="font-tech text-3xl md:text-4xl text-center text-[var(--gl-yellow)] mb-8">// REQUEST A DIRECTIVE //</h2>
+            <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+                Need a system that feels like it was ripped from an after-market cyberdeck? Initiate a connection and drop your operational challenge.
+            </p>
+            <a href="mailto:contact@godah-labs.com" class="cyber-btn text-lg">
+                OPEN DIRECTIVES LINK
+            </a>
+        </section>
+    </main>
+
+    <footer class="border-t border-[var(--gl-blue-alt)]/30 mt-20 md:mt-32 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500 font-tech text-sm">
+            <p>DIRECTIVE CHANNEL SEALED_</p>
+            <p>&copy; 2025 GODAH-LABS. ALL RIGHTS RESERVED.</p>
+            <p>SYSTEM_ID: GL_WEB_NODE_002</p>
+        </div>
+    </footer>
+
+    <script src="directives.js"></script>
+</body>
+</html>
+

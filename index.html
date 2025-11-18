@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godah-Labs | Cybernetic Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Rajdhani (techy) and Inter (clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="overflow-x-hidden">
+    <!-- Scanlines effect -->
+    <div class="scanlines"></div>
+
+    <!-- Fixed UI Elements -->
+    <div class="fixed top-4 right-4 z-50 font-tech text-xs text-[var(--gl-blue)]">
+        STATUS: ONLINE // VER 1.0.2
+    </div>
+    <div class="fixed bottom-4 left-8 z-50 font-tech text-xs text-[var(--gl-yellow)]">
+        SYS_LINK: SECURE
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="site-header" class="site-header sticky top-0 z-50 bg-[var(--gl-black-alt)]/80 backdrop-blur-md border-b border-[var(--gl-blue-alt)]/30">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="Index.html" class="inline-flex items-center h-14 pr-4">
+                <img src="glabslogotransparent.png" alt="Godah Labs Logo" class="h-14 w-auto transform" style="transform: scale(1.18); transform-origin: left center;"
+                     onerror="this.style.display='none'; this.parentElement.innerHTML = '<span class=\'font-tech text-2xl text-white\'>GODAH LABS</span>';">
+            </a>
+            
+            <!-- Nav Links -->
+            <div class="hidden md:flex space-x-6 lg:space-x-10 font-tech text-lg">
+                <a href="Index.html" class="text-gray-300 hover:text-[var(--gl-yellow)] transition-colors">ABOUT</a>
+                <a href="DIRECTIVES.html" class="text-gray-300 hover:text-[var(--gl-yellow)] transition-colors">DIRECTIVES</a>
+                <a href="Index.html" class="text-gray-300 hover:text-[var(--gl-yellow)] transition-colors">CONTACT</a>
+            </div>
+            
+            <!-- Mobile Menu Button (optional, but good practice) -->
+            <div class="md:hidden">
+                <button class="text-[var(--gl-yellow)] text-3xl">
+                    &#9776; <!-- Simple hamburger icon -->
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12 md:py-20">
+
+        <!-- Hero Section - Banner -->
+        <section id="hero" class="mb-20 md:mb-32">
+            <div class="cyber-corners">
+                <img src="glabsbanner.png" alt="Godah Labs Cyber Banner" 
+                     class="w-full h-auto"
+                     onerror="this.style.display='none'; this.parentElement.innerHTML = '<div class=\'h-64 w-full bg-gray-900 flex items-center justify-center\'><h2 class=\'font-tech text-3xl text-red-500\'>// IMAGE LOAD FAILURE: GLABS_BANNER //</h2></div>';">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="text-center max-w-4xl mx-auto mb-20 md:mb-32">
+            <div id="about-sequence" class="terminal-sequence">
+                <span id="about-sequence-text" class="terminal-sequence-text glitch font-tech text-2xl md:text-3xl" data-text=""></span>
+                <span class="terminal-caret" aria-hidden="true">█</span>
+            </div>
+            <div id="about-content">
+                <h1 class="glitch font-tech text-4xl md:text-6xl mb-6" data-text="// WE ARE GODAH-LABS">
+                    // WE ARE GODAH-LABS
+                </h1>
+                <p class="terminal-line text-lg md:text-xl text-gray-300 mb-8">
+                    A software house forging the future with <span class="text-[var(--gl-blue)]">techy solutions</span>. We specialize in cybernetic integration, advanced AI platforms, and bespoke software that pushes the boundaries of reality.
+                </p>
+                <div class="text-left space-y-4 text-gray-200 leading-relaxed mb-10">
+                    <p class="terminal-line">Godah Labs is a one-person cyber-tech studio specialized in building automation-driven software systems, AI tools, and next-generation SaaS experiences.</p>
+                    <p class="terminal-line">Founded and operated by Saif Mohammed Godah, the lab focuses on crafting high-impact technology that blends futuristic aesthetics with real-world business value.</p>
+                    <p class="terminal-line">Driven by speed, precision, and engineering discipline, Godah Labs builds tools that feel like they’re pulled straight from a cyberpunk interface—but designed to run in production, scale cleanly, and solve actual operational problems for companies.</p>
+                    <p class="terminal-line">At its core, Godah Labs is built on one belief:</p>
+                    <p class="terminal-line font-tech text-[var(--gl-yellow)]">// If a process can be automated, augmented, or made smarter—do it //</p>
+                    <p class="terminal-line">From AI assistants like CASANDRA, to business automation engines, internal tools, dashboards, and cloud systems, Godah Labs delivers technology that enhances decision-making, removes manual work, and powers modern digital operations.</p>
+                    <p class="terminal-line">Cyber vibes. Real engineering. Zero bureaucracy. Just clean systems built fast, purposefully, and with vision.</p>
+                </div>
+                <a href="#services" class="cyber-btn text-lg">
+                    Explore Our Directives
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="mb-20 md:mb-32">
+            <h2 class="font-tech text-3xl md:text-4xl text-center text-[var(--gl-yellow-alt)] mb-12">
+                // OUR CORE DIRECTIVES
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1: AI -->
+                <div class="cyber-panel p-6">
+                    <h3 class="font-tech text-2xl text-[var(--gl-yellow)] mb-3">AI & AUTOMATION</h3>
+                    <p class="text-gray-400">
+                        From predictive analytics to autonomous systems and personal assistants like Hero <span class="font-bold text-white">CASANDRA</span>, we develop intelligent solutions that learn, adapt, and execute.
+                    </p>
+                </div>
+                
+                <!-- Service 2: Software Dev -->
+                <div class="cyber-panel p-6">
+                    <h3 class="font-tech text-2xl text-[var(--gl-yellow)] mb-3">BESPOKE SOFTWARE</h3>
+                    <p class="text-gray-400">
+                        Custom-built applications, enterprise systems, and distributed networks. If you can spec it, we can build it. Resilient, scalable, and secure.
+                    </p>
+                </div>
+                
+                <!-- Service 3: Security -->
+                <div class="cyber-panel p-6">
+                    <h3 class="font-tech text-2xl text-[var(--gl-yellow)] mb-3">CYBER DEFENSE</h3>
+                    <p class="text-gray-400">
+                        In a world of constant digital threats, we provide next-generation security protocols, threat hunting, and data encryption to keep your core systems safe.
+                    </Vp>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="text-center">
+             <h2 class="font-tech text-3xl md:text-4xl text-center text-[var(--gl-magenta)] mb-8">
+                // INITIATE CONTACT
+            </h2>
+            <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+                Ready to integrate? Connect with our technicians to discuss your next project.
+            </p>
+            <a href="mailto:contact@godah-labs.com" class="cyber-btn text-lg bg-[var(--gl-magenta)] border-[var(--gl-magenta)] hover:color-[var(--gl-magenta)] hover:shadow-[0_0_15px_var(--gl-magenta)]">
+                OPEN COMMS_LINK
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[var(--gl-blue-alt)]/30 mt-20 md:mt-32 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500 font-tech text-sm">
+            <p>CONNECTION TERMINATED_</p>
+            <p>&copy; 2025 GODAH-LABS. ALL RIGHTS RESERVED.</p>
+            <p>SYSTEM_ID: GL_WEB_NODE_001</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>

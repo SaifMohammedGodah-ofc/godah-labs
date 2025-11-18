@@ -1,0 +1,142 @@
+:root {
+    --gl-yellow: #ffd600;
+    --gl-yellow-alt: #eedf03;
+    --gl-black: #0d0d0d;
+    --gl-black-alt: #090b0b;
+    --gl-blue: #00b8ff;
+    --gl-blue-alt: #11b6d7;
+    --gl-magenta: #ff00ff;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--gl-black);
+    background-image: url('bgdirectives.png');
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    color: #e0e0e0;
+}
+.font-tech {
+    font-family: 'Rajdhani', sans-serif;
+    text-transform: uppercase;
+}
+.scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 9999;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(13, 13, 13, 0.1),
+        rgba(13, 13, 13, 0.3) 1px,
+        transparent 1px,
+        transparent 3px
+    );
+}
+.glitch {
+    position: relative;
+    font-weight: 900;
+    color: var(--gl-yellow);
+    letter-spacing: 0.1em;
+    animation: glitch-skew 0.6s infinite linear alternate-reverse;
+}
+.glitch::before,
+.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--gl-black);
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+.glitch::before {
+    left: -2px;
+    text-shadow: 1px 0 var(--gl-blue);
+    animation: glitch-anim-1 1.2s infinite linear alternate-reverse;
+}
+.glitch::after {
+    left: 2px;
+    text-shadow: -1px 0 var(--gl-magenta);
+    animation: glitch-anim-2 1.8s infinite linear alternate-reverse;
+}
+@keyframes glitch-anim-1 {
+    0% { clip: rect(42px, 9999px, 44px, 0); }
+    5% { clip: rect(12px, 9999px, 60px, 0); }
+    10% { clip: rect(40px, 9999px, 40px, 0); }
+    100% { clip: rect(38px, 9999px, 52px, 0); }
+}
+@keyframes glitch-anim-2 {
+    0% { clip: rect(25px, 9999px, 90px, 0); }
+    100% { clip: rect(50px, 9999px, 30px, 0); }
+}
+@keyframes glitch-skew {
+    0% { transform: skew(0deg); }
+    50% { transform: skew(0.5deg); }
+    100% { transform: skew(-0.5deg); }
+}
+.cyber-btn {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    background-color: var(--gl-yellow);
+    color: var(--gl-black);
+    padding: 12px 28px;
+    border: 2px solid var(--gl-yellow);
+    clip-path: polygon(0% 0%, 100% 0%, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0% 100%);
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+}
+.cyber-btn:hover {
+    background-color: transparent;
+    color: var(--gl-yellow);
+    box-shadow: 0 0 10px var(--gl-yellow), 0 0 20px var(--gl-yellow-alt);
+}
+.cyber-panel {
+    background-color: var(--gl-black-alt);
+    border: 1px solid var(--gl-blue-alt);
+    border-left: 4px solid var(--gl-yellow);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cyber-panel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px var(--gl-blue-alt);
+}
+.cyber-corners {
+    position: relative;
+    padding: 1rem;
+    border: 1px solid rgba(0, 184, 255, 0.2);
+}
+.cyber-corners::before,
+.cyber-corners::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-color: var(--gl-yellow);
+    border-style: solid;
+}
+.cyber-corners::before {
+    top: -2px;
+    left: -2px;
+    border-width: 2px 0 0 2px;
+}
+.cyber-corners::after {
+    bottom: -2px;
+    right: -2px;
+    border-width: 0 2px 2px 0;
+}
+.site-header {
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+.site-header.nav-hidden {
+    transform: translateY(-120%);
+    opacity: 0;
+}
+
